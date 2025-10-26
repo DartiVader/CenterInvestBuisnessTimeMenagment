@@ -1,0 +1,21 @@
+{
+  "name": "routing-service",
+  "version": "1.0.0",
+  "description": "Yandex Maps Routing Service",
+  "main": "routing-service.js",
+  "scripts": {
+    "start": "node routing-service.js",
+    "dev": "node routing-service.js"
+  },
+  "keywords": ["routing", "yandex", "maps"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "puppeteer": "^21.0.0"
+  },
+  "engines": {
+    "node": "22"
+  }
+}
