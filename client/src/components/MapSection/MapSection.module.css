@@ -1,0 +1,12 @@
+.mapSection {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Убрали стили для mapControls и controlButtons */
+
+.yandexMap {
+  width: 100%;
+  flex: 1;
+}

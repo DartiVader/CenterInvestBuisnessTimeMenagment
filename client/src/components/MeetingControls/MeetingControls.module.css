@@ -1,0 +1,225 @@
+.meetingControls {
+  padding: 20px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.meetingControls h3 {
+  margin: 0 0 15px 0;
+  font-size: 26px;
+  font-weight: 600;
+  color: #2c5f2d;
+}
+
+.controlsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.controlGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.controlGroup label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+}
+
+.controlGroup input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.controlGroup input:focus {
+  outline: none;
+  border-color: #2c5f2d;
+}
+
+.stats {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  font-size: 12px;
+  color: #666;
+}
+
+.actionButtons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 15px; /* Увеличили отступ для кнопки Яндекс Карт */
+}
+
+.actionButtons button {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.actionButtons button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.optimizeButton {
+  background: #28a745;
+  color: white;
+}
+
+.optimizeButton:hover:not(:disabled) {
+  background: #218838;
+}
+
+.exportButton {
+  background: #6f42c1;
+  color: white;
+}
+
+.exportButton:hover:not(:disabled) {
+  background: #5a359c;
+}
+
+/* Стили для секции Яндекс Карт */
+.yandexMapsSection {
+  width: 100%;
+}
+
+.yandexMapsButton {
+  background: #ffc107;
+  color: #000;
+  border: none;
+  padding: 16px 20px; /* Увеличили padding для утолщения */
+  border-radius: 8px; /* Немного увеличили радиус */
+  font-weight: 700; /* Сделали текст жирнее */
+  cursor: pointer;
+  transition: all 0.3s ease; /* Добавили transition для всех свойств */
+  font-size: 18px; /* Чуть увеличили шрифт */
+  width: 100%;
+  min-height: 60px; /* Минимальная высота для утолщения */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Легкая тень для объема */
+}
+
+.yandexMapsButton:hover:not(:disabled) {
+  background: #e0a800;
+  transform: translateY(-1px); /* Легкий подъем при наведении */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Увеличиваем тень при наведении */
+}
+
+.yandexMapsButton:active:not(:disabled) {
+  transform: translateY(0); /* Возвращаем на место при нажатии */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.yandexMapsButton:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Мобильные стили */
+@media (max-width: 768px) {
+  .actionButtons {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .yandexMapsButton {
+    padding: 14px 18px; /* Немного меньше на мобильных */
+    min-height: 50px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .yandexMapsButton {
+    padding: 12px 16px;
+    min-height: 48px;
+    font-size: 14px;
+  }
+}
+/* Добавьте в конец MeetingControls.module.css */
+
+.modalContent {
+  text-align: center;
+}
+
+.progressBar {
+  width: 100%;
+  height: 8px;
+  background: #e9ecef;
+  border-radius: 4px;
+  margin: 20px 0;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #28a745, #20c997);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.progressText {
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 20px;
+}
+
+.progressSteps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.progressSteps li {
+  padding: 8px 0;
+  border-bottom: 1px solid #f8f9fa;
+  color: #6c757d;
+}
+
+.progressSteps li.completed {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.progressSteps li:last-child {
+  border-bottom: none;
+}
+
+.resultsContent {
+  text-align: left;
+}
+
+.resultItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+.resultItem:last-child {
+  border-bottom: none;
+}
+
+.resultNote {
+  margin-top: 15px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  text-align: center;
+  font-style: italic;
+  color: #6c757d;
+}

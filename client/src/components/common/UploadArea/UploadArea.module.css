@@ -1,0 +1,103 @@
+.uploadContainer {
+  max-width: 800px;
+  margin: 0 auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(100vh - 80px);
+  padding: 20px;
+}
+
+.uploadArea {
+  border: 2px dashed #2c5f2d;
+  border-radius: 12px;
+  padding: 60px 40px;
+  text-align: center;
+  background: #f8fff8;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+  touch-action: manipulation;
+}
+
+.uploadIcon {
+  font-size: 60px;
+  margin-bottom: 20px;
+  color: #2c5f2d;
+}
+
+.uploadArea:hover {
+  background: #f0fff0;
+  border-color: #245a25;
+}
+
+.uploadArea.dragOver {
+  background: #e8f5e8;
+  border-color: #245a25;
+}
+
+.uploadText {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c5f2d;
+  margin-bottom: 12px;
+}
+
+.uploadSubtext {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.fileInput {
+  display: none;
+}
+
+/* Мобильные стили */
+@media (max-width: 768px) {
+  .uploadContainer {
+    padding: 16px;
+    min-height: calc(100vh - 60px);
+    justify-content: flex-start;
+    margin-top: 20px;
+  }
+  
+  .uploadArea {
+    padding: 40px 20px;
+    margin-bottom: 12px;
+  }
+  
+  .uploadIcon {
+    font-size: 48px;
+    margin-bottom: 16px;
+  }
+  
+  .uploadText {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .uploadSubtext {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .uploadArea {
+    padding: 30px 16px;
+  }
+  
+  .uploadIcon {
+    font-size: 40px;
+  }
+  
+  .uploadText {
+    font-size: 18px;
+  }
+  
+  .uploadSubtext {
+    font-size: 13px;
+  }
+}
